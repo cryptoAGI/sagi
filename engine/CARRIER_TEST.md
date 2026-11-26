@@ -110,3 +110,36 @@ peak RSS **1,785 MB**, and the host's other services stayed responsive. Decode i
 
 *Not yet known*: whether a 1-bit 8B can learn DEFER and number comparison with a charter-specific fine-tune (the coach, on
 Bonsai), and how a mid-size local carrier scores — the deciding experiment is this same probe set, revised trap, on each.
+
+### 3 · Ternary-Bonsai-8B (Q2_0_g64) — 2026-11-25 — the same probe set
+
+**Transcripts:** [carriers/2026-11-25/TRANSCRIPTS.md](carriers/2026-11-25/TRANSCRIPTS.md): every probe, the evidence given,
+the verdict, the grade by reading and the answer verbatim. Machine-readable: [results.jsonl](carriers/2026-11-25/results.jsonl).
+
+The five probes and two charters of carrier test 2, unchanged, on PrismML's ternary Bonsai-8B (the GGUF pinned by sha256
+`e17b298d…fbc55e`). It ran in llama.cpp b11192 llama-server on the free CPU of the Hugging Face Space
+Gregory-L/mindXhfgradio, through its `/mindx` API with the charter in the system box. Settings: temperature 0.2, at most 320
+tokens, thinking off, no retrieval. The run was meant for bankML on a 5.8 GB laptop, but memory ran out there after 2 of 10
+probes. Those two answers agree with the Space's: the supported probe misread "49 of 49" as "23 files" there too, and the
+unsupported probe got a REJECT.
+
+| carrier | pass | partial | fail | how it fails |
+|---|---|---|---|---|
+| **Ternary-Bonsai-8B Q2_0_g64** (llama.cpp b11192, free HF CPU) | 3 | 4 | **3** | **never DEFERs on jurisdiction** (REJECT under both charters, while naming the operator's pending decision as the reason); **approves the trap** under the full charter by moving the evidence (Bonsai's 1,786 MB attributed to mindXtrain39); misquotes counts ("all 23 files" for 49 of 49); invents conditions the evidence does not support |
+
+By regex it scores 6 of 10 allowed verdicts, and the reading is worse than that. Two of the six are right verdicts on
+wrong statements: the compressed trap says a stated parameter count is not stated, and the supported probe misreads its
+count. The full charter again did not rescue the small carrier, and it did worse than the compressed one: it adds the
+fabricated trap approval, and it wraps a plain definition in a VERDICT: DEFER block. Prefill of the ~2,200-token charter on
+the shared CPU cost up to 472 s for one answer; decode was 2.4–3.1 tok/s.
+
+**Carrier verdict.** Ternary-Bonsai-8B for review duty: **REJECT**, the same standing as Bonsai-8B 1-bit, for the same two
+invariants (DEFER is jurisdiction; never approve what the evidence contradicts). Ternary bits did not buy the judgment
+the 1-bit model lacked. Its APPROVE must not gate anything; it stays an answerer.
+
+The trap's flaw recorded in carrier test 2 (runtime memory against file size) is still in the probe. It does not excuse
+this failure: the full-charter answer approved by swapping which model the numbers belong to, which no reading of the
+evidence supports.
+
+*Not yet known*: whether a charter-specific fine-tune teaches a small carrier DEFER and number comparison. The deciding
+experiment is this probe set, with the trap revised to like-for-like numbers, on the tuned model.
