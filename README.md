@@ -136,7 +136,7 @@ and [technical.md](https://github.com/cryptoAGI/savante/blob/main/technical.md).
 
 ## Lineage
 
-Extracted from the mindX Gödel-machine project (Project Chimaiera) by
+Extracted from the <a href="https://mindx.pythai.net">mindX</a> Gödel-machine project (Project Chimaiera) by
 [Professor Codephreak](https://github.com/Professor-Codephreak). The engine's
 doctrine — *science requires objective truth* — is instrumented on-chain in
 the PYTHAI constellation: SCIEN·TIFIC (measured accuracy, chronos.oracle
